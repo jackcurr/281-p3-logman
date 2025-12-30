@@ -1,0 +1,13 @@
+99:99:99:99:99|System|System shutdown
+05:00:00:00:00|Threade|Test test
+04:00:00:00:03|Pane|Pane value reset
+04:00:00:00:01|Seed|Bad seed received
+05:00:00:01:00|Touch|File created
+06:01:01:01:00|User|User accessed system
+04:00:00:01:00|Thread|Thread 2 update
+04:00:00:00:61|TCP|TCP Protocol #2
+07:99:99:99:99|TCP|TCP protocol exploded
+04:00:00:00:60|Thread|Thread pane updated
+05:00:00:00:01|ALRM|Arbitrary test
+04:00:00:00:02|UI|UI set
+07:00:00:00:00|Thread|Thread 2 deleted

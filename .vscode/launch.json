@@ -1,0 +1,13 @@
+{
+    "configurations": [
+    {
+        "type": "lldb",
+        "request": "launch",
+        "name": "Launch",
+        "program": "${workspaceFolder}/logman_debug",
+        "args": ["-f", "test-3-log.txt"],
+        "stdio": ["test-3-cmds.txt", null, null],
+        "cwd": "${workspaceFolder}"
+    }
+    ]
+}
